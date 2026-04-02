@@ -1,0 +1,11 @@
+# Ignore sensitive variable files
+*.tfvars
+*.tfvars.json
+
+# Ignore local terraform state and plugins
+.terraform/
+*.tfstate
+*.tfstate.backup
+
+# Ignore log files
+*.log
