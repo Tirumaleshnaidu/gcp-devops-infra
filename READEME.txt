@@ -1,1 +1,3 @@
 Infra setup for apperal application.
+
+Maintaining a dedicated repo for Terraform changes.
